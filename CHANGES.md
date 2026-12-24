@@ -9,6 +9,13 @@ first appeared.
   standard AE2 or AE2 Unofficial Extended Life.
 - Back up the world before installing or updating the mod.
 
+## Unreleased
+
+- **A gas P2P tunnel no longer loses gas into a tank whose chunk is not loaded**, and looking for the tank no longer
+  loads or generates its chunk.
+- The content type picker shows the name of gases in the game's language, English and Ukrainian for now.
+- Requires AE2UD 1.6.24 or newer.
+
 ## 1.0.0 - 2026-10-24
 
 - **Gas is a kind of content an ME network holds.** It is registered with AE2UD the way blocks and items are
