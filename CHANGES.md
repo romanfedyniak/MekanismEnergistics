@@ -9,7 +9,7 @@ first appeared.
   standard AE2 or AE2 Unofficial Extended Life.
 - Back up the world before installing or updating the mod.
 
-## Unreleased
+## 1.0.1 - 2026-12-24
 
 - **A gas P2P tunnel no longer loses gas into a tank whose chunk is not loaded**, and looking for the tank no longer
   loads or generates its chunk.
