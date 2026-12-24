@@ -18,3 +18,5 @@ item.mekeng:portable_gas_cell_1024k.name=§b1024k§r Portable Gas Cell
 item.mekeng:portable_gas_cell_4096k.name=§b4096k§r Portable Gas Cell
 item.mekeng:portable_gas_cell_16384k.name=§b16384k§r Portable Gas Cell
 item.mekeng:gas_p2p.name=P2P Tunnel - Gas
+
+mekeng.key_type.gas=Gases

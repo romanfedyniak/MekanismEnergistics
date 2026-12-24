@@ -10,7 +10,7 @@ import io.netty.buffer.ByteBuf;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.util.ResourceLocation;
-import net.minecraft.util.text.TextComponentString;
+import net.minecraft.util.text.TextComponentTranslation;
 import net.minecraft.util.text.TextFormatting;
 
 import mekanism.common.MekanismBlocks;
@@ -34,7 +34,7 @@ public final class AEGasKeyType extends AEKeyType {
     public static final AEGasKeyType INSTANCE = new AEGasKeyType();
 
     private AEGasKeyType() {
-        super(ID, AEGasKey.class, new TextComponentString("Gases"));
+        super(ID, AEGasKey.class, new TextComponentTranslation("mekeng.key_type.gas"));
     }
 
     @Override
