@@ -44,6 +44,8 @@ public class PartP2PGases extends PartP2PTunnel<PartP2PGases> implements IGasHan
 
     @Nullable
     private IGasHandler cachedTank;
+    @Nullable
+    private TileEntity cachedTankTile;
     private int tmpUsed;
 
     public PartP2PGases(final ItemStack is) {
@@ -224,12 +226,17 @@ public class PartP2PGases extends PartP2PTunnel<PartP2PGases> implements IGasHan
         if (!this.getProxy().isActive()) {
             return null;
         }
-        if (this.cachedTank != null) {
+
+        // Kept only while the tile in front is the one it came from: a tank whose chunk unloaded is a stale object,
+        // saved already, and what went into it is lost when the chunk loads again.
+        final TileEntity te = this.getLoadedFacingTile();
+        if (this.cachedTank != null && te == this.cachedTankTile) {
             return this.cachedTank;
         }
 
+        this.cachedTank = null;
+        this.cachedTankTile = te;
         final EnumFacing facing = this.getSide().getFacing();
-        final TileEntity te = this.getTile().getWorld().getTileEntity(this.getTile().getPos().offset(facing));
         if (te != null && te.hasCapability(Capabilities.GAS_HANDLER_CAPABILITY, facing.getOpposite())) {
             return this.cachedTank = te.getCapability(Capabilities.GAS_HANDLER_CAPABILITY, facing.getOpposite());
         }

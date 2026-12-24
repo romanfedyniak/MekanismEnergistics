@@ -15,7 +15,7 @@ import com.mekeng.github.proxy.CommonProxy;
         dependencies = MekEng.DEPENDENCIES)
 public class MekEng {
 
-    static final String DEPENDENCIES = "required-after:appliedenergistics2@[1.6.0,);required-after:mekanism;after:jei";
+    static final String DEPENDENCIES = "required-after:appliedenergistics2@[1.6.24,);required-after:mekanism;after:jei";
 
     public static final String MODID = Tags.MOD_ID;
 
